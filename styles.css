@@ -1,0 +1,16 @@
+.listing-item__priceusd {
+    margin-top: 3px;
+    color: var(--color-text-subdued);
+    font-size: 13px;
+    line-height: 17px;
+    white-space: nowrap;
+}
+.card__price-secondary {
+    margin-top: 2px;
+    color: var(--color-text-subdued);
+    font-size: 13px;
+    line-height: 19px;
+    white-space: nowrap;
+    font-family: "Open Sans";
+    font-weight: 400;
+}

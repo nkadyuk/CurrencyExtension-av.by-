@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "AV.BY currency extension",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://web-api.av.by/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://cars.av.by/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
